@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivam Shinde — AI &amp; Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Shivam Shinde, CSE-AI student and full stack developer building AI-powered web apps.">
+  <meta name="theme-color" content="#0d1424">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shivam Shinde — AI &amp; Full Stack Developer">
+  <meta property="og:description" content="Portfolio of Shivam Shinde, CSE-AI student and full stack developer building AI-powered web apps.">
+  <meta property="og:url" content="https://shivam-shinde-31.github.io/">
+  <meta property="og:image" content="https://shivam-shinde-31.github.io/assets/preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://shivam-shinde-31.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Chakra+Petch:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/1-base.css">
+  <link rel="stylesheet" href="css/2-theme.css">
+  <link rel="stylesheet" href="css/3-interactions.css">
+</head>
+<body>
+    <div id="root">
+      <div class="relative min-h-screen overflow-x-clip">
+        <canvas aria-hidden="true" class="pointer-events-none absolute inset-0 z-0 h-full w-full opacity-60"></canvas>
+        <div aria-hidden="true" class="pointer-events-none fixed left-0 top-0 z-[100] h-9 w-9 rounded-full opacity-0" id="cursor-dot" style="background: radial-gradient(circle, color-mix(in oklab, var(--color-primary) 55%, transparent), transparent 70%); border: 1px solid color-mix(in oklab, var(--color-primary) 60%, transparent);">
+        </div>
+
+        <!-- ===== 1. NAVIGATION BAR ===== -->
+        <header id="site-header" class="fixed inset-x-0 top-0 z-50 border-b border-(--color-line)/70 bg-(--color-canvas)/85 backdrop-blur-md transition-transform duration-500">
+          <div class="mx-auto flex h-16 max-w-[1200px] items-center justify-between px-4 sm:px-6"><a href="#top" class="font-display text-xl font-bold tracking-wide"><span class="text-(--color-cyan)">&lt;</span>Shivam<span class="text-(--color-cyan)">/&gt;</span></a>
+            <nav aria-label="Main" class="hidden items-center gap-1 md:flex"><a href="#about" class="relative rounded-md px-3 py-2 text-sm font-medium transition-colors duration-300 hover:text-(--color-ink) text-(--color-muted)">About</a><a href="#skills" class="relative rounded-md px-3 py-2 text-sm font-medium transition-colors duration-300 hover:text-(--color-ink) text-(--color-muted)">Skills</a><a href="#projects" class="relative rounded-md px-3 py-2 text-sm font-medium transition-colors duration-300 hover:text-(--color-ink) text-(--color-muted)">Projects</a><a href="#journey" class="relative rounded-md px-3 py-2 text-sm font-medium transition-colors duration-300 hover:text-(--color-ink) text-(--color-muted)">Journey</a><a href="#contact" class="relative rounded-md px-3 py-2 text-sm font-medium transition-colors duration-300 hover:text-(--color-ink) text-(--color-muted)">Contact</a><a href="assets/Shivam_Shinde_Resume.pdf" target="_blank" rel="noreferrer" class="btn-glow ml-3 inline-flex items-center gap-1.5 rounded-md bg-(--color-cyan) px-4 py-2 text-sm font-semibold text-(--color-night)"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> Resume</a>
+            </nav>
+            <button type="button" class="grid h-11 w-11 cursor-pointer place-items-center rounded-md border border-(--color-line) md:hidden" aria-label="Open menu" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button>
+          </div>
+        </header>
+        <main class="relative z-10">
+
+          <!-- ===== 2. HERO ===== -->
+          <section id="top" class="grid-glow relative overflow-hidden border-b border-(--color-line)">
+            <div class="mx-auto grid min-h-[100svh] max-w-[1200px] items-center gap-6 px-4 pb-16 pt-28 sm:px-6 lg:grid-cols-[1.15fr_1fr]">
+              <div class="relative z-10">
+                <p class="mono inline-flex items-center gap-2.5 rounded-full border border-(--color-cyan)/50 bg-(--color-cyan)/10 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.14em] text-(--color-cyan)" data-reveal><span class="blink inline-block h-2 w-2 rounded-full bg-(--color-amber)" aria-hidden="true"></span> Open to internships</p>
+                <h1 class="mt-4 font-display text-5xl font-bold leading-[1] tracking-tight sm:text-7xl" data-reveal>Shivam<span class="block text-(--color-cyan) [text-shadow:0_0_32px_color-mix(in_oklab,var(--color-primary)_45%,transparent)]">Shinde</span></h1>
+                <p class="mono mt-4 text-sm text-(--color-muted)" data-reveal>CSE-AI Student | Full Stack Developer | AI Enthusiast</p>
+                <p class="caret mt-5 min-h-[3.5rem] max-w-xl text-xl text-(--color-ink) sm:text-2xl" aria-label="Building AI-powered web apps, one project at a time.">Building AI-powered web apps, one project at a time.</p>
+                <div class="mt-8 flex flex-wrap gap-3" data-reveal><a href="#projects" class="btn-glow inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold bg-(--color-cyan) text-(--color-night)">View projects <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="#contact" class="btn-glow inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold border border-(--color-line) text-(--color-ink) hover:border-(--color-cyan)">Get in touch</a><a href="assets/Shivam_Shinde_Resume.pdf" target="_blank" class="btn-glow inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold border border-(--color-amber)/60 bg-(--color-amber)/10 text-(--color-amber) hover:border-(--color-amber)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> My Story</a>
+                </div>
+                <div class="mt-6 flex gap-4 text-(--color-muted)" data-reveal><a href="https://github.com/shivam-shinde-31" target="_blank" rel="noreferrer" aria-label="GitHub" data-tip="GitHub" class="tip badge relative rounded-md border border-(--color-line) p-2.5"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg></a><a href="https://linkedin.com/in/shivam-shinde-491374360" target="_blank" rel="noreferrer" aria-label="LinkedIn" data-tip="LinkedIn" class="tip badge relative rounded-md border border-(--color-line) p-2.5"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg></a><a href="mailto:shivamsomnath3107@gmail.com" aria-label="Email" data-tip="Email" class="tip badge relative rounded-md border border-(--color-line) p-2.5"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></a><a href="assets/Shivam_Shinde_Resume.pdf" target="_blank" rel="noreferrer" aria-label="Open my resume (PDF)" data-tip="Resume (PDF)" class="tip badge relative rounded-md border border-(--color-line) p-2.5"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg></a>
+                </div>
+              </div>
+              <div class="relative mx-auto aspect-square w-full max-w-[520px]">
+                <canvas aria-hidden="true" class="pointer-events-none h-full w-full "></canvas>
+                <button type="button" aria-label="View my photo larger" class="group absolute left-1/2 top-1/2 h-[34%] w-[34%] -translate-x-1/2 -translate-y-1/2 cursor-pointer" tabindex="0" data-reveal><img alt="Portrait of Shivam Shinde" class="h-full w-full rounded-full border-2 border-(--color-cyan) object-cover object-top shadow-[0_0_40px_color-mix(in_oklab,var(--color-primary)_40%,transparent)]" src="assets/shivam.jpg"><span aria-hidden="true" class="absolute inset-0 grid place-items-center rounded-full bg-(--color-night)/55 opacity-0 transition-opacity duration-300 group-hover:opacity-100"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zoom-in text-(--color-cyan)"><circle cx="11" cy="11" r="8"></circle><line x1="21" x2="16.65" y1="21" y2="16.65"></line><line x1="11" x2="11" y1="8" y2="14"></line><line x1="8" x2="14" y1="11" y2="11"></line></svg></span></button>
+              </div>
+            </div>
+          </section>
+
+          <!-- ===== 3. ABOUT ===== -->
+          <section id="about" class="mx-auto max-w-[1200px] px-4 py-24 sm:px-6">
+            <div class="mb-10" data-reveal>
+              <p class="mono text-xs uppercase tracking-[0.2em] text-(--color-cyan)">01 / About</p>
+              <h2 class="mt-2 font-display text-3xl font-bold sm:text-5xl">A little about me</h2>
+            </div>
+            <div class="grid gap-10 lg:grid-cols-[1.4fr_1fr]">
+              <div class="space-y-4 text-lg text-(--color-muted)">
+                <div class="" data-reveal>
+                  <p>I'm a Computer Science Engineering student specializing in Artificial Intelligence, with a strong interest in AI and software development.</p>
+                </div>
+                <div class="" data-reveal>
+                  <p>I enjoy exploring new technologies and applying what I learn through hands-on projects, including AI-powered web applications. I'm building a solid foundation in programming and problem-solving.</p>
+                </div>
+                <div class="" data-reveal>
+                  <p>I'm looking for internships and collaborations where I can learn from experienced teams and contribute to real products.</p>
+                </div>
+                <div class="" data-reveal>
+                  <p class="mono flex items-center gap-2 text-sm text-(--color-faint)"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg> Pune, Maharashtra, India</p>
+                </div>
+              </div>
+              <div class="grid grid-cols-3 gap-3 self-start">
+                <div class="" data-reveal>
+                  <div class="panel bracket px-3 py-4 text-center">
+                    <p class="font-display text-2xl font-bold sm:text-3xl"><span>5</span></p>
+                    <p class="mono mt-1 text-[10px] uppercase tracking-[0.15em] text-(--color-faint)">Projects</p>
+                  </div>
+                </div>
+                <div class="" data-reveal>
+                  <div class="panel bracket px-3 py-4 text-center">
+                    <p class="font-display text-2xl font-bold sm:text-3xl"><span>8.3</span></p>
+                    <p class="mono mt-1 text-[10px] uppercase tracking-[0.15em] text-(--color-faint)">CGPA</p>
+                  </div>
+                </div>
+                <div class="" data-reveal>
+                  <div class="panel bracket px-3 py-4 text-center">
+                    <p class="font-display text-2xl font-bold sm:text-3xl">2028</p>
+                    <p class="mono mt-1 text-[10px] uppercase tracking-[0.15em] text-(--color-faint)">Expected grad</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ===== 4. SKILLS ===== -->
+          <section id="skills" class="border-y border-(--color-line) bg-(--color-night)/70 py-24">
+            <div class="mx-auto max-w-[1200px] px-4 sm:px-6">
+              <div class="mb-10" data-reveal>
+                <p class="mono text-xs uppercase tracking-[0.2em] text-(--color-cyan)">02 / Skills</p>
+                <h2 class="mt-2 font-display text-3xl font-bold sm:text-5xl">What I work with</h2>
+              </div>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div class="" data-reveal>
+                  <div class="panel h-full p-5">
+                    <h3 class="font-display text-lg font-semibold text-(--color-amber)">Languages</h3>
+                    <ul class="mt-4 flex flex-wrap gap-2">
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">Python</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">C++</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">JavaScript</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">SQL</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">HTML</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">CSS</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="" data-reveal>
+                  <div class="panel h-full p-5">
+                    <h3 class="font-display text-lg font-semibold text-(--color-amber)">AI &amp; Data</h3>
+                    <ul class="mt-4 flex flex-wrap gap-2">
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">Generative AI</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">Prompt Engineering</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">Hugging Face</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">AI Workflow Automation (n8n)</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">APIs</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">Matplotlib</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="" data-reveal>
+                  <div class="panel h-full p-5">
+                    <h3 class="font-display text-lg font-semibold text-(--color-amber)">Web &amp; Databases</h3>
+                    <ul class="mt-4 flex flex-wrap gap-2">
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">MongoDB</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">Bootstrap</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">Database Management Systems</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">Data Structures &amp; Algorithms (C++)</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="" data-reveal>
+                  <div class="panel h-full p-5">
+                    <h3 class="font-display text-lg font-semibold text-(--color-amber)">Tools &amp; Cloud</h3>
+                    <ul class="mt-4 flex flex-wrap gap-2">
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">VSCode</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">GitHub</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">AWS (EC2, S3, VPC)</li>
+                      <li class="badge mono cursor-default rounded-full border border-(--color-line) bg-(--color-panel-2) px-3 py-1.5 text-xs text-(--color-muted)">Virtualization concepts</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ===== 5. PROJECTS ===== -->
+          <section id="projects" class="mx-auto max-w-[1200px] px-4 py-24 sm:px-6">
+            <div class="mb-10" data-reveal>
+              <p class="mono text-xs uppercase tracking-[0.2em] text-(--color-cyan)">03 / Projects</p>
+              <h2 class="mt-2 font-display text-3xl font-bold sm:text-5xl">Things I've built</h2>
+            </div>
+            <div class="grid gap-5 md:grid-cols-2">
+              <div class="md:col-span-2" data-reveal>
+                <div class="h-full" style="perspective: 900px;">
+                  <article class="tilt panel flex h-full flex-col p-6">
+                    <h3 class="font-display text-xl font-bold">AI Mystery Room</h3>
+                    <p class="mt-3 flex-1 text-(--color-muted)">Generates case files with suspects, evidence, hints and final accusations from short fictional scenarios. AI output is validated locally, with fallback models and rate limits for guests and signed-in users.</p>
+                    <ul class="mt-4 flex flex-wrap gap-1.5">
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">React</li>
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">Express.js</li>
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">MongoDB</li>
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">Gemini API</li>
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">REST APIs</li>
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">JavaScript</li>
+                    </ul>
+                    <div class="mt-5 flex gap-5 text-sm"><a href="https://github.com/shivam-shinde-31/AI_Mystery_Room" target="_blank" rel="noreferrer" class="ulink inline-flex items-center gap-1.5 pb-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg> Code</a><a href="https://aimysteryroom-lake.vercel.app/" target="_blank" rel="noreferrer" class="ulink inline-flex items-center gap-1.5 pb-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg> Demo</a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div class="" data-reveal>
+                <div class="h-full" style="perspective: 900px;">
+                  <article class="tilt panel flex h-full flex-col p-6">
+                    <h3 class="font-display text-xl font-bold">Rag-Bot</h3>
+                    <p class="mt-3 flex-1 text-(--color-muted)">An HR policy assistant that answers employee questions from company policy PDFs, using semantic search and a language model, with an out-of-scope check for unrelated questions.</p>
+                    <ul class="mt-4 flex flex-wrap gap-1.5">
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">Python</li>
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">LangChain</li>
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">Groq API</li>
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">Hugging Face</li>
+                    </ul>
+                    <div class="mt-5 flex gap-5 text-sm"><a href="https://github.com/shivam-shinde-31/RAG-BOT-" target="_blank" rel="noreferrer" class="ulink inline-flex items-center gap-1.5 pb-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg> Code</a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div class="" data-reveal>
+                <div class="h-full" style="perspective: 900px;">
+                  <article class="tilt panel flex h-full flex-col p-6">
+                    <h3 class="font-display text-xl font-bold">Luxury Rental Platform</h3>
+                    <p class="mt-3 flex-1 text-(--color-muted)">A full-stack app for high-end rentals with property search, filtering, media galleries, booking inquiries and listing management.</p>
+                    <ul class="mt-4 flex flex-wrap gap-1.5">
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">Full-stack</li>
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">Database</li>
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">Auth</li>
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">REST APIs</li>
+                    </ul>
+                    <div class="mt-5 flex gap-5 text-sm"><a href="https://github.com/shivam-shinde-31/luxury-rentals" target="_blank" rel="noreferrer" class="ulink inline-flex items-center gap-1.5 pb-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg> Code</a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div class="" data-reveal>
+                <div class="h-full" style="perspective: 900px;">
+                  <article class="tilt panel flex h-full flex-col p-6">
+                    <h3 class="font-display text-xl font-bold">AI Podcast Generator</h3>
+                    <p class="mt-3 flex-1 text-(--color-muted)">An n8n workflow that receives text through a webhook, writes a short podcast script with Google Gemini, and turns it into audio with the Murf text-to-speech API.</p>
+                    <ul class="mt-4 flex flex-wrap gap-1.5">
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">n8n</li>
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">Google Gemini</li><li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">Murf AI</li><li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">Webhooks</li>
+                    </ul>
+                    <div class="mt-5 flex gap-5 text-sm"><a href="https://github.com/shivam-shinde-31/n8n-ai-assistant" target="_blank" rel="noreferrer" class="ulink inline-flex items-center gap-1.5 pb-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg> Code</a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div class="" data-reveal>
+                <div class="h-full" style="perspective: 900px;">
+                  <article class="tilt panel flex h-full flex-col p-6">
+                    <h3 class="font-display text-xl font-bold">AI-Powered News Creator</h3>
+                    <p class="mt-3 flex-1 text-(--color-muted)">An automated news pipeline using webhooks and custom API integrations, with LLM summaries that turn long articles into daily briefs sorted by topic and sentiment.</p>
+                    <ul class="mt-4 flex flex-wrap gap-1.5">
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">n8n</li>
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">Webhooks</li>
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">API integrations</li>
+                      <li class="mono rounded border border-(--color-amber)/40 px-2 py-0.5 text-[11px] text-(--color-amber)">LLM</li>
+                    </ul>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ===== 6. JOURNEY ===== -->
+          <section id="journey" class="border-y border-(--color-line) bg-(--color-night)/70 py-24">
+            <div class="mx-auto max-w-[1200px] px-4 sm:px-6">
+              <div class="mb-10" data-reveal>
+                <p class="mono text-xs uppercase tracking-[0.2em] text-(--color-cyan)">04 / Journey</p>
+                <h2 class="mt-2 font-display text-3xl font-bold sm:text-5xl">Education &amp; milestones</h2>
+              </div>
+              <div class="relative ml-3 max-w-3xl pl-8"><span aria-hidden="true" class="absolute bottom-0 left-0 top-0 w-px bg-(--color-line)"></span><span aria-hidden="true" class="absolute bottom-0 left-0 top-0 w-0.5 bg-(--color-cyan) shadow-[0_0_12px_var(--color-primary)]" id="journey-progress" style="transform-origin: center top; transform: scaleY(0)"></span>
+                <div class="relative pb-10 last:pb-0" data-reveal><span aria-hidden="true" class="absolute -left-[37px] top-1.5 h-3 w-3 rounded-full border-2 border-(--color-cyan) bg-(--color-canvas)"></span>
+                  <p class="mono text-xs uppercase tracking-[0.15em] text-(--color-amber)">2022</p>
+                  <h3 class="mt-1 font-display text-xl font-semibold">Orchid Techno School</h3>
+                  <p class="mt-1 text-(--color-muted)">Class X, CBSE · 81.80%</p>
+                </div>
+                <div class="relative pb-10 last:pb-0" data-reveal><span aria-hidden="true" class="absolute -left-[37px] top-1.5 h-3 w-3 rounded-full border-2 border-(--color-cyan) bg-(--color-canvas)"></span>
+                  <p class="mono text-xs uppercase tracking-[0.15em] text-(--color-amber)">2024</p>
+                  <h3 class="mt-1 font-display text-xl font-semibold">Tanwani Junior College</h3>
+                  <p class="mt-1 text-(--color-muted)">Class XII, Maharashtra State Board · 81.00%</p>
+                </div>
+                <div class="relative pb-10 last:pb-0" data-reveal><span aria-hidden="true" class="absolute -left-[37px] top-1.5 h-3 w-3 rounded-full border-2 border-(--color-cyan) bg-(--color-canvas)"></span>
+                  <p class="mono text-xs uppercase tracking-[0.15em] text-(--color-amber)">2024</p>
+                  <h3 class="mt-1 font-display text-xl font-semibold">Entrance exams</h3>
+                  <p class="mt-1 text-(--color-muted)">JEE Mains 81.14 percentile (AIR 279941) · MHT-CET 92.30 percentile</p>
+                </div>
+                <div class="relative pb-10 last:pb-0" data-reveal><span aria-hidden="true" class="absolute -left-[37px] top-1.5 h-3 w-3 rounded-full border-2 border-(--color-cyan) bg-(--color-canvas)"></span>
+                  <p class="mono text-xs uppercase tracking-[0.15em] text-(--color-amber)">Now – 2028</p>
+                  <h3 class="mt-1 font-display text-xl font-semibold">G.H. Raisoni College of Engineering, Pune</h3>
+                  <p class="mt-1 text-(--color-muted)">B.Tech in CSE (Artificial Intelligence) · 8.30/10</p>
+                </div>
+              </div>
+              <div class="mt-16 grid gap-4 md:grid-cols-3">
+                <div class="" data-reveal>
+                  <div class="panel h-full p-5">
+                    <h3 class="font-display text-lg font-semibold">Smart India Hackathon (Campus Edition)</h3>
+                    <p class="mt-2 text-sm text-(--color-muted)">Built a working prototype for a real-world problem statement, co-engineered frontend and backend modules, and defended design choices in live demos.</p>
+                  </div>
+                </div>
+                <div class="" data-reveal>
+                  <div class="panel h-full p-5">
+                    <h3 class="font-display text-lg font-semibold">Event management</h3>
+                    <p class="mt-2 text-sm text-(--color-muted)">Managed event execution and crowd management.</p>
+                  </div>
+                </div>
+                <div class="" data-reveal>
+                  <div class="panel h-full p-5">
+                    <h3 class="font-display text-lg font-semibold">Cricket &amp; Kabaddi</h3>
+                    <p class="mt-2 text-sm text-(--color-muted)">Represented the region in district-level cricket tournaments; selected for the school kabaddi team.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ===== 7. CONTACT ===== -->
+          <section id="contact" class="mx-auto max-w-[1200px] px-4 py-24 sm:px-6">
+            <div class="mb-10" data-reveal>
+              <p class="mono text-xs uppercase tracking-[0.2em] text-(--color-cyan)">05 / Contact</p>
+              <h2 class="mt-2 font-display text-3xl font-bold sm:text-5xl">Let's work together</h2>
+            </div>
+            <div class="" data-reveal>
+              <p class="max-w-xl text-lg text-(--color-muted)">I'm looking for internships and collaborations in AI and software development. Say hello. I'd love to connect.</p>
+            </div>
+            <div class="mt-8 grid gap-3 sm:grid-cols-2">
+              <div class="" data-reveal><a href="mailto:shivamsomnath3107@gmail.com" rel="noreferrer" class="tilt panel flex items-center gap-3 px-5 py-4"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail text-(--color-cyan)"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg> <span class="ulink pb-0.5">shivamsomnath3107@gmail.com</span></a>
+              </div>
+              <div class="" data-reveal><a href="tel:9226449597" rel="noreferrer" class="tilt panel flex items-center gap-3 px-5 py-4"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone text-(--color-cyan)"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg> <span class="ulink pb-0.5">9226449597</span></a>
+              </div>
+              <div class="" data-reveal><a href="https://linkedin.com/in/shivam-shinde-491374360" target="_blank" rel="noreferrer" class="tilt panel flex items-center gap-3 px-5 py-4"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin text-(--color-cyan)"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg> <span class="ulink pb-0.5">LinkedIn</span></a>
+              </div>
+              <div class="" data-reveal><a href="https://github.com/shivam-shinde-31" target="_blank" rel="noreferrer" class="tilt panel flex items-center gap-3 px-5 py-4"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github text-(--color-cyan)"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg> <span class="ulink pb-0.5">GitHub</span></a>
+              </div>
+              <div class="" data-reveal><a href="assets/Shivam_Shinde_Resume.pdf" rel="noreferrer" class="tilt panel flex items-center gap-3 px-5 py-4"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text text-(--color-cyan)"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> <span class="ulink pb-0.5">Resume (PDF)</span></a>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <!-- ===== 8. FOOTER ===== -->
+        <footer class="relative z-10 border-t border-(--color-line) bg-(--color-night) py-8 text-center text-sm text-(--color-faint)">© 2026 Shivam Shinde · Pune, India
+        </footer>
+      </div>
+    </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
